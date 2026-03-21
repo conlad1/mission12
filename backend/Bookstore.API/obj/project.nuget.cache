@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LT7lYf6Yb/c=",
+  "success": true,
+  "projectFilePath": "/Users/conrad/projects/bookstore/backend/Bookstore.API/Bookstore.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/conrad/.nuget/packages/microsoft.aspnetcore.openapi/10.0.5/microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "/Users/conrad/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
